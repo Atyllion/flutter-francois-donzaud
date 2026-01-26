@@ -1,16 +1,25 @@
-## Liste des films 
+Trois captures d'écran :
 
-![List](/assets/liste.png)
+### La liste principale des films 
 
-## Vus en Grille
+![images](/assets/liste.png)
 
-![Grid](/assets/grid.png)
+### La page des favoris
 
+![images](/assets/fav.png)
 
-## Page des favoris
+### La page de détails d'un film avec poster et informations complètes
 
-![Fav](/assets/fav.png)
+![images](/assets/details.png)
 
-## Details d'un film
+Ajoute .vscode/ dans ton .gitignore et documente comment lancer l'app dans le README
 
-![Détails](/assets/details.png)
+## Créer une clé API avec Watchmode
+[Lien](https://github.com/sepios87/cours-flutter/blob/dev/tp/tp4.md#obtenir-la-cl%C3%A9-api-watchmode-ou-regarde-dautres-services-si-tu-pr%C3%A9f%C3%A8res)
+
+## Utiliser la clé API créer
+[Lien](https://github.com/sepios87/cours-flutter/blob/dev/tp/tp4.md#comment-lancer-lapplication-avec-ta-cl%C3%A9-api)
+
+## Tutoriel complet 
+
+[Lien](https://github.com/sepios87/cours-flutter/blob/dev/tp/tp4.md#-tp4--liste-de-films-avec-api-watchmode-et-dio)
